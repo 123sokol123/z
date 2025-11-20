@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\Victor\source\repos\Project3\Project3\main.cpp(39,17): warning C4566: символ, представленный универсальным именем символа "\u20BD", невозможно представить в текущей кодовой странице (1251)
+  Project3.vcxproj -> C:\Users\Victor\source\repos\Project3\x64\Debug\Project3.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.

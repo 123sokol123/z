@@ -1,0 +1,5 @@
+﻿  main.cpp
+C:\Users\Victor\source\repos\Project4_IMPER\Project4_IMPER\main.cpp(46,30): warning C4566: символ, представленный универсальным именем символа "\u20BD", невозможно представить в текущей кодовой странице (1251)
+  Project4_IMPER.vcxproj -> C:\Users\Victor\source\repos\Project4_IMPER\x64\Debug\Project4_IMPER.exe
+  "pwsh.exe" не является внутренней или внешней
+  командой, исполняемой программой или пакетным файлом.
