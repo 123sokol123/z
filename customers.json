@@ -1,0 +1,14 @@
+[
+  {
+    "customer_id": "C001",
+    "name": "Ivan Petrov",
+    "phone": "+79991234567",
+    "bonus_points": 120
+  },
+  {
+    "customer_id": "C002",
+    "name": "Anna Smirnova",
+    "phone": "+79997654321",
+    "bonus_points": 450
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "product_id": "P001",
+    "name": "Nike Air Zoom Pegasus 40",
+    "size": "42",
+    "price": 12990,
+    "hall": 12,
+    "stock": 34
+  },
+  {
+    "product_id": "P002",
+    "name": "Adidas Ultraboost 22",
+    "size": "43",
+    "price": 14990,
+    "hall": 8,
+    "stock": 20
+  },
+  {
+    "product_id": "P003",
+    "name": "Puma Run XX Nitro",
+    "size": "41",
+    "price": 11950,
+    "hall": 5,
+    "stock": 17
+  },
+  {
+    "product_id": "P004",
+    "name": "Demix Trail Runner",
+    "size": "44",
+    "price": 7990,
+    "hall": 15,
+    "stock": 50
+  },
+  {
+    "product_id": "P005",
+    "name": "Reebok Nano X3",
+    "size": "42",
+    "price": 13900,
+    "hall": 4,
+    "stock": 12
+  },
+  {
+    "product_id": "P006",
+    "name": "Columbia Winter Jacket",
+    "size": "L",
+    "price": 16490,
+    "hall": 7,
+    "stock": 26
+  },
+  {
+    "product_id": "P007",
+    "name": "The North Face Sport Backpack",
+    "size": "30L",
+    "price": 8990,
+    "hall": 10,
+    "stock": 40
+  },
+  {
+    "product_id": "P008",
+    "name": "Kettler Cast Iron Dumbbell 10kg",
+    "size": "10kg",
+    "price": 2990,
+    "hall": 3,
+    "stock": 60
+  },
+  {
+    "product_id": "P009",
+    "name": "Demix Yoga Mat Pro",
+    "size": "180x60",
+    "price": 1590,
+    "hall": 14,
+    "stock": 45
+  },
+  {
+    "product_id": "P010",
+    "name": "Garmin Forerunner 55 GPS Watch",
+    "size": "Universal",
+    "price": 18990,
+    "hall": 2,
+    "stock": 10
+  }
+]
